@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Havsons Global Enterprise LLP | Grocery</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="brand"><span class="monogram">H</span><div><b>HAVSONS</b><small>GLOBAL ENTERPRISE LLP</small></div></div><div class="topnote">A MORE CONSIDERED WAY TO SHOP</div><button class="cartpill" onclick="document.querySelector('#basket').scrollIntoView({behavior:'smooth'})">Basket <span id="cartcount">0</span></button></header>
+<main>
+<section class="hero"><div class="eyebrow">YOUR NEIGHBOURHOOD STORE</div><h1>Everyday essentials.<br><i>Thoughtfully selected.</i></h1><p>Shop pantry staples, snacks, beverages, home care and daily essentials — delivered locally.</p><a class="goldbtn" href="#catalog">Explore the collection <span>↗</span></a><div class="hero-stamp">HAVSONS<br><small>LOCAL DELIVERY</small></div></section>
+<section class="intro"><div><div class="eyebrow">THE HAVSONS EDIT</div><h2>Good choices for<br>everyday living.</h2></div><p>Discover carefully organised essentials for your home. Dairy and fresh produce are not part of our current catalogue.</p></section>
+<section id="catalog"><div class="sectionhead"><div><div class="eyebrow">SHOP BY CATEGORY</div><h2>Browse essentials</h2></div><input id="search" placeholder="Search products..." aria-label="Search products"></div><div class="chips" id="categories"></div><div class="grid" id="products"><p class="muted">Loading products…</p></div></section>
+<section class="basket" id="basket"><div><div class="eyebrow">YOUR SELECTION</div><h2>Your basket</h2><div id="basketitems" class="muted">Your basket is empty.</div><div class="total">Subtotal <b id="subtotal">₹0</b></div></div><form id="orderform"><h3>Delivery details</h3><input name="name" placeholder="Full name" required><input name="phone" placeholder="Mobile number" inputmode="tel" required><textarea name="address" placeholder="Complete local delivery address" required></textarea><select name="payment"><option value="COD">Cash on Delivery</option><option value="UPI on delivery">UPI (confirm with store)</option></select><button class="darkbtn">Place order request</button><small class="muted">Demo checkout: no online payment is collected. The store must confirm your order.</small></form></section>
+</main><footer><div class="brand"><span class="monogram">H</span><div><b>HAVSONS</b><small>GLOBAL ENTERPRISE LLP</small></div></div><p>Local delivery · Everyday essentials</p><small>© Havsons Global Enterprise LLP</small></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="app.js"></script>
+</body></html>
